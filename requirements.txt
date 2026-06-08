@@ -1,0 +1,8 @@
+# Network Scanner — runtime dependencies
+# Python 3.12+
+
+scapy>=2.5.0          # Packet crafting, ARP scanning
+rich>=13.7.0           # Terminal tables, coloured logging
+
+# ── Development / testing (install with: pip install -r requirements-dev.txt) ──
+# See requirements-dev.txt
